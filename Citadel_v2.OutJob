@@ -15,7 +15,7 @@ LifeCycleDefinitionGUID=
 RevisionNamingSchemeGUID=
 
 [OutputGroup1]
-Name=
+Name=Job Group
 Description=
 TargetOutputMedium=Manufacturing Data
 VariantName=[No Variations]
@@ -36,7 +36,7 @@ OutputMedium4_Type=Publish
 OutputMedium5=JLCPCB
 OutputMedium5_Type=GeneratedFiles
 OutputType1=Gerber
-OutputName1=70
+OutputName1=Gerber Files
 OutputCategory1=Fabrication
 OutputDocumentPath1=
 OutputVariantName1=
@@ -50,7 +50,7 @@ OutputDefault1=0
 Configuration1_Name1=OutputConfigurationParameter1
 Configuration1_Item1=AddToAllLayerClasses.Set= |AddToAllPlots.Set=SerializeLayerHash.Version~2,ClassName~TLayerToBoolean|CentrePlots=False|DrillDrawingSymbol=GraphicsSymbol|DrillDrawingSymbolSize=200000|EmbeddedApertures=True|FilmBorderSize=10000000|FilmXSize=200000000|FilmYSize=160000000|FlashAllFills=False|FlashPadShapes=True|G54OnApertureChange=False|GenerateDRCRulesFile=True|GenerateDRCRulesFile=True|GenerateReliefShapes=True|GerberUnit=Metric|GerberUnit=Metric|IncludeUnconnectedMidLayerPads=False|LayerClassesMirror.Set= |LayerClassesPlot.Set="Electrical Layers"|LeadingAndTrailingZeroesMode=SuppressLeadingZeroes|MaxApertureSize=2500000|MinusApertureTolerance=39|MinusApertureTolerance=39|Mirror.Set=SerializeLayerHash.Version~2,ClassName~TLayerToBoolean|MirrorDrillDrawingPlots=False|MirrorDrillGuidePlots=False|NoRegularPolygons=False|NumberOfDecimals=4|NumberOfDecimals=4|OptimizeChangeLocationCommands=True|OptimizeChangeLocationCommands=True|OriginPosition=Relative|Panelize=False|Plot.Set=SerializeLayerHash.Version~2,ClassName~TLayerToBoolean,16973830~1,16973832~1,16973834~1,16973835~1,16973833~1,16973831~1,16908289~1,16908290~1,16908291~1,16908292~1,16908293~1,16908294~1,16908301~1,16908302~1,16908303~1,16908304~1,16908305~1,16973837~1,16973848~1,16973849~1|PlotPositivePlaneLayers=False|PlotUsedDrillDrawingLayerPairs=True|PlotUsedDrillGuideLayerPairs=False|PlusApertureTolerance=39|PlusApertureTolerance=39|Record=GerberView|SoftwareArcs=False|Sorted=False|Sorted=False|DocumentPath=[PCB Document]
 OutputType2=NC Drill
-OutputName2=75
+OutputName2=NC Drill Files
 OutputCategory2=Fabrication
 OutputDocumentPath2=
 OutputVariantName2=
@@ -64,13 +64,13 @@ OutputDefault2=0
 Configuration2_Name1=OutputConfigurationParameter1
 Configuration2_Item1=BoardEdgeRoutToolDia=2000000|GenerateBoardEdgeRout=False|GenerateDrilledSlotsG85=False|GenerateEIADrillFile=False|GenerateSeparatePlatedNonPlatedFiles=False|NumberOfDecimals=4|NumberOfUnits=4|OptimizeChangeLocationCommands=True|OriginPosition=Relative|Record=DrillView|Units=Metric|ZeroesMode=SuppressTrailingZeroes|DocumentPath=[PCB Document]
 OutputType3=IPC2581
-OutputName3=80
+OutputName3=IPC-2581 Files
 OutputCategory3=Fabrication
 OutputDocumentPath3=
 OutputVariantName3=
-OutputEnabled3=1
+OutputEnabled3=0
 OutputEnabled3_OutputMedium1=0
-OutputEnabled3_OutputMedium2=5
+OutputEnabled3_OutputMedium2=0
 OutputEnabled3_OutputMedium3=0
 OutputEnabled3_OutputMedium4=0
 OutputEnabled3_OutputMedium5=0
@@ -78,13 +78,13 @@ OutputDefault3=0
 Configuration3_Name1=OutputConfigurationParameter1
 Configuration3_Item1=Record=IPC2581View|IPC2581Version=B|MeasurementSystem=Metric|FloatingPointPrecision=6|IsWiseSupport=False|DocumentPath=C:\Work\Altium Projects\2-Layer\PCB1.PcbDoc
 OutputType4=Design Rules Check
-OutputName4=98
+OutputName4=DRC
 OutputCategory4=Validation
 OutputDocumentPath4=
 OutputVariantName4=
 OutputEnabled4=1
 OutputEnabled4_OutputMedium1=0
-OutputEnabled4_OutputMedium2=6
+OutputEnabled4_OutputMedium2=5
 OutputEnabled4_OutputMedium3=0
 OutputEnabled4_OutputMedium4=0
 OutputEnabled4_OutputMedium5=0
@@ -93,7 +93,7 @@ PageOptions4=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintS
 Configuration4_Name1=OutputConfigurationParameter1
 Configuration4_Item1=?
 OutputType5=Footprint Comparison Report
-OutputName5=98
+OutputName5=Footprint Comparison
 OutputCategory5=Validation
 OutputDocumentPath5=
 OutputVariantName5=
@@ -107,7 +107,7 @@ OutputDefault5=0
 Configuration5_Name1=OutputConfigurationParameter1
 Configuration5_Item1=Record=TUpdateFromPCBLibrariesSettings|DocumentPath=C:\Work\Altium Projects\2-Layer\PCB1.PcbDoc
 OutputType6=PCB Print
-OutputName6=97
+OutputName6=PCB Prints
 OutputCategory6=Documentation
 OutputDocumentPath6=
 OutputVariantName6=
@@ -159,7 +159,7 @@ Configuration6_Name19=OutputConfigurationParameter19
 Configuration6_Item19=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=Mechanical4|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer|DocumentPath=C:\Work\Altium Projects\2-Layer\PCB1.PcbDoc
 PcbPrintPreferences6=
 OutputType7=Pick Place
-OutputName7=90
+OutputName7=Pick & Place
 OutputCategory7=Assembly
 OutputDocumentPath7=
 OutputVariantName7=
@@ -205,7 +205,7 @@ Configuration8_Name9=OutputConfigurationParameter9
 Configuration8_Item9=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=Mechanical16|Polygon=Full|PrintOutIndex=1|Record=PcbPrintLayer
 PcbPrintPreferences8=
 OutputType9=BOM_PartType
-OutputName9=85
+OutputName9=BOM
 OutputCategory9=Report
 OutputDocumentPath9=
 OutputVariantName9=
@@ -234,7 +234,7 @@ Configuration9_Item7=Line #=54|Comment=52|Description=82|Designator=80|Revision 
 Configuration9_Name8=VisibleOrder_Flat
 Configuration9_Item8=Comment=52|Description=82|Designator=80|Quantity=67|Value=100|Tolerance=100|Voltage=100|Power=100|Manufacturer=100|Manufacturer Part Number=100|Supplier 1=100|Supplier Part Number 1=142|Assembly Notes=100
 OutputType10=PDF3D
-OutputName10=97
+OutputName10=PDF3D
 OutputCategory10=Documentation
 OutputDocumentPath10=
 OutputVariantName10=
@@ -249,7 +249,7 @@ PageOptions10=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|Print
 Configuration10_Name1=OutputConfigurationParameter1
 Configuration10_Item1=Record=ExportPDF3DSetting|Version=110|Format=0|Flags=8158|Scheme=0|ViewColorR0=255|ViewColorG0=255|ViewColorB0=255|ViewLignt0=9|ViewColorR1=255|ViewColorG1=255|ViewColorB1=255|ViewLignt1=9|ViewColorR2=255|ViewColorG2=255|ViewColorB2=255|ViewLignt2=9|ViewColorR3=255|ViewColorG3=255|ViewColorB3=255|ViewLignt3=9|DocumentPath=C:\Work\Altium Projects\2-Layer\PCB1.PcbDoc
 OutputType11=Schematic Print
-OutputName11=95
+OutputName11=Schematic Prints
 OutputCategory11=Documentation
 OutputDocumentPath11=[Project Physical Documents]
 OutputVariantName11=
@@ -264,7 +264,7 @@ PageOptions11=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|Print
 Configuration11_Name1=OutputConfigurationParameter1
 Configuration11_Item1=Record=SchPrintView|ShowNoERC=False|ShowParamSet=False|ShowProbe=False|ShowBlanket=False|NoERCSymbolsToShow="Thin Cross","Thick Cross","Small Cross",Checkbox,Triangle|ShowNote=False|ShowNoteCollapsed=True|ShowOpenEnds=True|ExpandDesignator=True|ExpandNetLabel=False|ExpandPort=False|ExpandSheetNum=False|ExpandDocNum=False|PrintArea=0|PrintAreaRect.X1=0|PrintAreaRect.Y1=0|PrintAreaRect.X2=0|PrintAreaRect.Y2=0
 OutputType12=PCBDrawing
-OutputName12=97
+OutputName12=Draftsman PDF
 OutputCategory12=Documentation
 OutputDocumentPath12=
 OutputVariantName12=
@@ -277,13 +277,13 @@ OutputEnabled12_OutputMedium5=0
 OutputDefault12=0
 PageOptions12=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
 OutputType13=Test Points For Assembly
-OutputName13=98
+OutputName13=Test Point Report
 OutputCategory13=Assembly
 OutputDocumentPath13=
 OutputVariantName13=
 OutputEnabled13=1
 OutputEnabled13_OutputMedium1=0
-OutputEnabled13_OutputMedium2=7
+OutputEnabled13_OutputMedium2=6
 OutputEnabled13_OutputMedium3=0
 OutputEnabled13_OutputMedium4=0
 OutputEnabled13_OutputMedium5=0
@@ -305,7 +305,7 @@ OutputDefault14=0
 Configuration14_Name1=OutputConfigurationParameter1
 Configuration14_Item1=Record=PickPlaceView|Units=Metric|GenerateCSVFormat=True|GenerateTextFormat=False|ShowUnits=False|Separator=.|ExcludeFilterParam=False|IncludeVariations=False|IncludeStandardNoBOM=True|Filter= |FilterActive=False|YFlip=False|Column#1=Name:Designator,Fixed:True,Metric:False,Visible:True,Sort:None,Position:0|Column#2=Name:Comment,Fixed:True,Metric:False,Visible:True,Sort:None,Position:1|Column#3=Name:Layer,Fixed:True,Metric:False,Visible:True,Sort:None,Position:2|Column#4=Name:Footprint,Fixed:True,Metric:False,Visible:True,Sort:None,Position:3|Column#5=Name:Footprint Description,Fixed:True,Metric:False,Visible:False,Sort:None,Position:4|Column#6=Name:Center-X,Fixed:True,Metric:True,Visible:True,Sort:None,Position:5|Column#7=Name:Center-Y,Fixed:True,Metric:True,Visible:True,Sort:None,Position:6|Column#8=Name:Rotation,Fixed:True,Metric:False,Visible:True,Sort:None,Position:7|Column#9=Name:Description,Fixed:True,Metric:False,Visible:True,Sort:None,Position:8|Column#10=Name:ComponentKind,Fixed:True,Metric:False,Visible:False,Sort:None,Position:9|Column#11=Name:Height,Fixed:True,Metric:True,Visible:False,Sort:None,Position:10|Column#12=Name:Ref-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:11|Column#13=Name:Ref-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:12|Column#14=Name:Pad-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:13|Column#15=Name:Pad-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:14|Column#16=Name:Variation,Fixed:True,Metric:False,Visible:False,Sort:None,Position:15|DocumentPath=[PCB Document]
 OutputType15=BOM_PartType
-OutputName15=BOM
+OutputName15=JLCPCB BOM
 OutputCategory15=Report
 OutputDocumentPath15=
 OutputVariantName15=
@@ -337,7 +337,7 @@ Configuration15_Item8=Comment=110|Description=445|Quantity=67|Manufacturer 1=102
 [PublishSettings]
 OutputFilePath2=C:\Work\Git\bus-compressor\Project Outputs for bus-compressor\BusDriver_1A_2023-09-28_Manufacturing Data\
 ReleaseManaged2=1
-OutputBasePath2=Project Outputs for bus-compressor
+OutputBasePath2=Project Outputs for Free Documents
 OutputPathMedia2==ModelName+'_'+Rev+'_'+CurrentDate+ '_Manufacturing Data'
 OutputPathMediaValue2==ModelName+'_'+Rev+'_'+CurrentDate+ '_Manufacturing Data'
 OutputPathOutputer2=[Output Custom]
@@ -350,7 +350,7 @@ OutputFileNameSpecial2=
 OpenOutput2=1
 OutputFilePath3=Project Outputs for Free Documents\ModelName-Rev-2021-04-14-Manufacturing PDF\
 ReleaseManaged3=1
-OutputBasePath3=Project Outputs for bus-compressor
+OutputBasePath3=Project Outputs for Free Documents
 OutputPathMedia3==ModelName+'_'+Rev+'_'+CurrentDate+'_Manufacturing PDF'
 OutputPathMediaValue3==ModelName+'_'+Rev+'_'+CurrentDate+'_Manufacturing PDF'
 OutputPathOutputer3=
@@ -377,7 +377,7 @@ PDFACompliance3=Disabled
 PDFVersion3=Default
 OutputFilePath4=Project Outputs for Free Documents\ModelName-Rev-2021-04-14-Schematic Print\ModelName-OutputName-Rev-2021-04-14-Schematic Print.PDF
 ReleaseManaged4=1
-OutputBasePath4=Project Outputs for bus-compressor
+OutputBasePath4=Project Outputs for Free Documents
 OutputPathMedia4==ModelName+'_'+Rev+'_'+CurrentDate+'_Schematic Print'
 OutputPathMediaValue4==ModelName+'_'+Rev+'_'+CurrentDate+'_Schematic Print'
 OutputPathOutputer4=[Output Type]
@@ -404,7 +404,7 @@ PDFACompliance4=Disabled
 PDFVersion4=Default
 OutputFilePath5=C:\Work\Git\bus-compressor\Project Outputs for bus-compressor\
 ReleaseManaged5=1
-OutputBasePath5=Project Outputs for bus-compressor
+OutputBasePath5=Project Outputs for Free Documents
 OutputPathMedia5=
 OutputPathMediaValue5=
 OutputPathOutputer5=[Output Custom]
